@@ -12,15 +12,7 @@ Autobiography,  Contact,  Connect  and more
   body { font-family: Arial, sans-serif; color: white; }
 
 
-<p2>My Gallery</p2>
 
-<img src="IMG-20261201-WA0069" alt="My Photo" width="300">
-<br><br>
-
-<video width="320" controls>
-  <source src="1edf8b0a77f6d8d4d77825341139ab29.mp4" type="video/mp4">
-  Your browser does not support the video.
-</video>
 
 
 

@@ -11,10 +11,32 @@ Autobiography,  Contact,  Connect  and more
     * { margin: 0; padding: 0; box-sizing: border-box; }
   body { font-family: Arial, sans-serif; color: white; }
 
+
+<h2>My Gallery</h2>
+
+<img src="IMG-20261201-WA0069" alt="My Photo" width="300">
+<br><br>
+
+<video width="320" controls>
+  <source src="1edf8b0a77f6d8d4d77825341139ab29.mp4" type="video/mp4">
+  Your browser does not support the video.
+</video>
+
+
+
+
+
+
+
+
+
+
+
+
   /* BACKGROUND PHOTO SECTION */
   .hero {
     min-height: 100vh;
-    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)), url('c:\Usersc:\Users\Seck Maladho\Desktop\jackson mator\1783789304057.jpg\1783789304057.jpg');
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)), url('IMG-20261201-WA0069.jpg');
     background-size: cover;
     background-position: center top;
     display: flex;

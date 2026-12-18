@@ -12,7 +12,7 @@ Autobiography,  Contact,  Connect  and more
   body { font-family: Arial, sans-serif; color: white; }
 
 
-<h2>My Gallery</h2>
+<p2>My Gallery</p2>
 
 <img src="IMG-20261201-WA0069" alt="My Photo" width="300">
 <br><br>
